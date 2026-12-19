@@ -1,0 +1,43 @@
+[0m22:06:47.164746 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014882543620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014884983ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014884983890>]}
+
+
+============================== 22:06:47.171218 | 9afdade7-5523-4705-b1c5-39de6ece066a ==============================
+[0m22:06:47.171218 [info ] [MainThread]: Running with dbt=1.11.7
+[0m22:06:47.172059 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\LAPTOP MART\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init --skip-profile-setup airbnb', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:06:47.325924 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\LAPTOP MART\.dbt
+[0m22:06:47.332339 [debug] [MainThread]: Starter project path: C:\Users\LAPTOP MART\OneDrive\Desktop\dbt-hands-on\dbt-airbnb-repo\.venv\Lib\site-packages\dbt\include\starter_project
+[0m22:06:47.378548 [info ] [MainThread]: 
+Your new dbt project "airbnb" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:06:47.380360 [debug] [MainThread]: Command `dbt init` succeeded at 22:06:47.380091 after 0.41 seconds
+[0m22:06:47.380881 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014884B28050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014884B117F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014883853020>]}
+[0m22:06:47.381457 [debug] [MainThread]: Flushing usage events
+[0m22:06:49.150249 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:58:58.989253 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024A452DB620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024A4772BED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024A4772B890>]}
+
+
+============================== 09:58:58.999908 | 5635d3f4-298e-44d6-9e75-15a63177ec28 ==============================
+[0m09:58:58.999908 [info ] [MainThread]: Running with dbt=1.11.7
+[0m09:58:59.001733 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\LAPTOP MART\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m09:58:59.002784 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\LAPTOP MART\OneDrive\Desktop\dbt-hands-on\dbt-airbnb-repo\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m09:58:59.005246 [debug] [MainThread]: Command `dbt run` failed at 09:58:59.004900 after 0.37 seconds
+[0m09:58:59.006112 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024A4772E780>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024A47789010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024A465F3130>]}
+[0m09:58:59.006880 [debug] [MainThread]: Flushing usage events
+[0m09:59:00.214749 [debug] [MainThread]: An error was encountered while trying to flush usage events
